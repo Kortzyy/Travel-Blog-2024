@@ -1,42 +1,146 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-    <title>Your Creative Travel Blog</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | Far Afield</title>
+  <meta name="description" content="About Far Afield, a slow-travel journal covering six destinations on six continents.">
+  <meta name="theme-color" content="#F7F3EC">
+  <meta property="og:title" content="About | Far Afield">
+  <meta property="og:description" content="About Far Afield, a slow-travel journal covering six destinations on six continents.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Inter:wght@400..600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="js/main.js" defer></script>
 </head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="wordmark" href="index.html" aria-label="Far Afield, home"><span class="wordmark__mark" aria-hidden="true"></span>Far <em>Afield</em></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle__label">Menu</span><span class="nav-toggle__bars" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul class="site-nav__list" role="list">
+          <li><a class="site-nav__link" href="destination.html">Destinations</a></li>
+          <li><a class="site-nav__link" href="culture.html">Culture</a></li>
+          <li><a class="site-nav__link" href="food.html">Food</a></li>
+          <li><a class="site-nav__link" href="about.html" aria-current="page">About</a></li>
+        </ul>
+        <p class="site-nav__meta">Six destinations · six continents · one slow pace</p>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-head" aria-labelledby="page-title">
+      <div class="container" data-reveal>
+        <p class="eyebrow">About</p>
+        <h1 id="page-title">Far <em>Afield</em></h1>
+        <p class="page-head__dek">A travel journal for people who'd rather stay a week than tick off a country.</p>
+      </div>
+    </section>
 
-<body style="
-    background: linear-gradient(rgba(12, 12, 12, 0.7), rgba(32, 32, 32, 0.7)), url(images/nzflag.jpg);background-size: cover;">
-
-    <p class="ab">ABOUT</p>
-
-    <header class="top">
-        <a href="index.html" class="title">Let's Travel</a>
-
-        <div class="navbar">
-            <a href="index.html">HOME</a>
-            <a href="destination.html">DESTINATIONS</a>
-            <a href="culture.html">CULTURES</a>
-            <a href="food.html">FOODS</a>
-            <a href="about.html">ABOUT</a>
+    <section class="section" aria-labelledby="story-title" style="padding-top:0">
+      <div class="container">
+        <div class="grid">
+          <div class="about-split__media portrait" data-reveal>
+            <div class="media"><img src="images/about/portrait.jpg" alt="Portrait of the author on the road" loading="lazy" decoding="async"></div>
+          </div>
+          <div class="about-split__body" data-reveal>
+            <h2 id="story-title" class="visually-hidden">Our story</h2>
+            <div class="prose prose--dropcap">
+              <p class="lede">This journal began as a diary of a single country: New Zealand, with its glaciers and fiords, hāngī and haka, and a way of welcoming strangers that changes how you travel.</p>
+              <p>That trip set the template. Stay long enough to learn a few words and find a favourite café. Eat what's in season. Understand a custom before you photograph it. Then write it all down properly, with the practical details we wish someone had given us.</p>
+              <p>Today Far Afield covers <a href="destinations/new-zealand.html">New Zealand</a>, <a href="destinations/kyoto.html">Kyoto</a>, <a href="destinations/amalfi-coast.html">Amalfi Coast</a>, <a href="destinations/sacred-valley.html">Cusco &amp; the Sacred Valley</a>, <a href="destinations/marrakech.html">Marrakech</a> and <a href="destinations/oaxaca.html">Oaxaca</a>, six destinations on six continents, each with the same structure: the story, the pictures, the highlights, a day-by-day itinerary and honest practical tips.</p>
+            </div>
+          </div>
         </div>
-    </header>
+      </div>
+    </section>
 
-    <img src="images/nzmap.webp" class="nzmap">
+    <section class="section section--sunk" aria-labelledby="how-we-travel">
+      <div class="container">
+      <div class="section-head" data-reveal>
+        <div class="section-head__text">
+          <p class="eyebrow">Our approach</p>
+          <h2 id="how-we-travel">How we travel</h2>
+        </div>
+      </div>
+        <ol class="principles" role="list" data-reveal-group>
+          <li data-reveal>
+            <h3>Stay longer</h3>
+            <p>Fewer places, more days. Our itineraries leave room for weather, wrong turns and long lunches.</p>
+          </li>
+          <li data-reveal>
+            <h3>Eat locally</h3>
+            <p>Markets, family kitchens and the stall with the queue. Food is the fastest way into any culture.</p>
+          </li>
+          <li data-reveal>
+            <h3>Travel with respect</h3>
+            <p>We explain customs before you meet them, credit the communities behind them, and tell you when to put the camera down.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
 
-    <p class="nzmapword">
-        New Zealand is a small country located at Oceana Continent. It's a hidden and
-        underrated country in which is not so popular for the people in the world.
-        New Zealand's have very unique traditions and cultures. It's also surrounded by
-        natures like mountains, glaciers, beaches, lakes and volcanoes. Additionally,
-        New Zealand is a very beautiful and peaceful country. Fun fact, lambs population
-        are more than people who's living in this country. So if you're a tourists who
-        wants to go in the New Zealand, read this TRAVEL BLOG for more information.
-    </p>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <section class="section" aria-labelledby="note-title">
+      <div class="container">
+        <div class="grid">
+          <div style="grid-column:1/-1;max-width:var(--measure)" data-reveal>
+            <p class="eyebrow">A note on accuracy</p>
+            <h2 id="note-title" style="font-size:var(--step-3)">Things change. We try to keep up.</h2>
+            <p style="margin-top:var(--space-4);color:var(--ink-soft)">Opening hours, ticket systems, entry rules and track conditions change all the time. We check our practical tips when we write them, but always confirm the details with official sources before you go.</p>
+            <a class="btn btn--primary" style="margin-top:var(--space-6)" href="destination.html">Start planning <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="grid footer__top">
+        <div class="footer__brand">
+          <a class="wordmark" href="index.html" aria-label="Far Afield, home"><span class="wordmark__mark" aria-hidden="true"></span>Far <em>Afield</em></a>
+          <p>A journal of slow travel: long stays, good food, and the practical notes we wish we'd had before we went.</p>
+        </div>
+        <div class="footer__col">
+          <h2>Destinations</h2>
+          <ul role="list">
+            <li><a href="destinations/new-zealand.html">New Zealand</a></li>
+            <li><a href="destinations/kyoto.html">Kyoto</a></li>
+            <li><a href="destinations/amalfi-coast.html">Amalfi Coast</a></li>
+            <li><a href="destinations/sacred-valley.html">Cusco &amp; the Sacred Valley</a></li>
+            <li><a href="destinations/marrakech.html">Marrakech</a></li>
+            <li><a href="destinations/oaxaca.html">Oaxaca</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h2>Journal</h2>
+          <ul role="list">
+            <li><a href="destination.html">All destinations</a></li>
+            <li><a href="destination.html#when">When to go</a></li>
+            <li><a href="culture.html">Culture</a></li>
+            <li><a href="food.html">Food</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h2>Far Afield</h2>
+          <ul role="list">
+            <li><a href="about.html">About</a></li>
+            <li><a href="about.html#how-we-travel">How we travel</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> Far Afield. Travel details change, so check before you go.</p>
+        <a class="back-to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

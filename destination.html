@@ -1,85 +1,194 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-    <title>Your Creative Travel Blog</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Destinations | Far Afield</title>
+  <meta name="description" content="Six in-depth travel guides across six continents, with a month-by-month planner for when to go.">
+  <meta name="theme-color" content="#F7F3EC">
+  <meta property="og:title" content="Destinations | Far Afield">
+  <meta property="og:description" content="Six in-depth travel guides across six continents, with a month-by-month planner for when to go.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Inter:wght@400..600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="js/main.js" defer></script>
 </head>
-
-<body style="
-    background: linear-gradient(rgba(12, 12, 12, 0.7), rgba(32, 32, 32, 0.7)),
-    url(images/destibg.webp);
-    background-repeat: no-repeat;
-    background-size: cover;
-    height: 100vh;
-    width: 100%;
-    background-attachment: fixed;
-">
-
-    <p class="de">DESTINATIONS</p>
-
-    <header class="top">
-        <a href="index.html" class="title">Let's Travel</a>
-
-        <div class="navbar">
-            <a href="index.html">HOME</a>
-            <a href="destination.html">DESTINATIONS</a>
-            <a href="culture.html">CULTURES</a>
-            <a href="food.html">FOODS</a>
-            <a href="about.html">ABOUT</a>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="wordmark" href="index.html" aria-label="Far Afield, home"><span class="wordmark__mark" aria-hidden="true"></span>Far <em>Afield</em></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle__label">Menu</span><span class="nav-toggle__bars" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul class="site-nav__list" role="list">
+          <li><a class="site-nav__link" href="destination.html" aria-current="page">Destinations</a></li>
+          <li><a class="site-nav__link" href="culture.html">Culture</a></li>
+          <li><a class="site-nav__link" href="food.html">Food</a></li>
+          <li><a class="site-nav__link" href="about.html">About</a></li>
+        </ul>
+        <p class="site-nav__meta">Six destinations · six continents · one slow pace</p>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-head" aria-labelledby="page-title">
+      <div class="container">
+        <div class="grid">
+          <div class="page-head__text" data-reveal>
+            <p class="eyebrow">The guides</p>
+            <h1 id="page-title">Six places, <em>six continents</em></h1>
+            <p class="page-head__dek">Every guide follows the same shape: the story, the pictures, five highlights, a day-by-day itinerary and the practical notes you'll actually need.</p>
+          </div>
+          <div class="page-head__mosaic" aria-hidden="true" data-reveal>
+            <div class="media media--no-label" data-dest="new-zealand"><img src="images/new-zealand/fiordland.webp" alt="" loading="lazy" decoding="async"></div>
+            <div class="media media--no-label" data-dest="kyoto"><img src="images/kyoto/hero.jpg" alt="" loading="lazy" decoding="async"></div>
+            <div class="media media--no-label" data-dest="marrakech"><img src="images/marrakech/hero.jpg" alt="" loading="lazy" decoding="async"></div>
+          </div>
         </div>
-    </header>
+      </div>
+    </section>
 
-    <p class="cathedralcove">CATHEDRAL COVE</p>
-    <img src="images/cathedralcove.jpg" class="cathedral">
-    <p class="cathedralword">
-        Cathedral Cove is located at Coromandel Peninsula, New Zealand. It is a cave beach
-        that's famous for its rock formation. Additionally, Cathedral Cove is a good destination
-        in New Zealand because it has a beautiful sceneries, cottages, location points so, it's
-        definitely worth it to go here.
-    </p>
+    <section class="section section--tight" aria-labelledby="all-dest" style="padding-top:0">
+      <div class="container">
+        <h2 class="visually-hidden" id="all-dest">All destinations</h2>
+        <div class="filters" role="group" aria-label="Filter destinations by trip style" data-filter-group="dest-grid" data-filter-status="dest-status" data-noun="destinations">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">All <span class="chip__count">6</span></button>
+          <button class="chip" type="button" data-filter="nature" data-name="Nature &amp; hiking" aria-pressed="false">Nature &amp; hiking <span class="chip__count">2</span></button>
+          <button class="chip" type="button" data-filter="coast" data-name="Coast &amp; islands" aria-pressed="false">Coast &amp; islands <span class="chip__count">2</span></button>
+          <button class="chip" type="button" data-filter="culture" data-name="Culture &amp; history" aria-pressed="false">Culture &amp; history <span class="chip__count">4</span></button>
+          <button class="chip" type="button" data-filter="food" data-name="Food &amp; drink" aria-pressed="false">Food &amp; drink <span class="chip__count">4</span></button>
+        </div>
+        <p class="filter-status" id="dest-status" role="status" aria-live="polite"></p>
+        <div class="card-grid" id="dest-grid" data-reveal-group>
+        <article class="dest-card" data-dest="new-zealand" data-keys="nature coast" data-reveal>
+          <div class="media media--no-label"><img src="images/new-zealand/cathedral-cove.webp" alt="" loading="lazy" decoding="async"></div>
+          <div class="dest-card__body">
+            <p class="dest-card__meta"><span>Oceania · Aotearoa</span><span>Best Nov–Mar</span></p>
+            <h2 class="dest-card__title"><a href="destinations/new-zealand.html">New Zealand<span class="arrow" aria-hidden="true">→</span></a></h2>
+            <p class="dest-card__dek">Fiords, glaciers and a living Māori culture at the bottom of the world.</p>
+          </div>
+        </article>
+        <article class="dest-card" data-dest="kyoto" data-keys="culture food" data-reveal>
+          <div class="media media--no-label"><img src="images/kyoto/hero.jpg" alt="" loading="lazy" decoding="async"></div>
+          <div class="dest-card__body">
+            <p class="dest-card__meta"><span>Asia · Japan</span><span>Best Late Mar–Apr · Nov</span></p>
+            <h2 class="dest-card__title"><a href="destinations/kyoto.html">Kyoto<span class="arrow" aria-hidden="true">→</span></a></h2>
+            <p class="dest-card__dek">A thousand years of temples, tea houses and lantern-lit lanes.</p>
+          </div>
+        </article>
+        <article class="dest-card" data-dest="amalfi-coast" data-keys="coast food" data-reveal>
+          <div class="media media--no-label"><img src="images/amalfi-coast/hero.jpg" alt="" loading="lazy" decoding="async"></div>
+          <div class="dest-card__body">
+            <p class="dest-card__meta"><span>Europe · Italy</span><span>Best May–Jun · Sep</span></p>
+            <h2 class="dest-card__title"><a href="destinations/amalfi-coast.html">Amalfi Coast<span class="arrow" aria-hidden="true">→</span></a></h2>
+            <p class="dest-card__dek">Cliffside villages, lemon terraces and a sea the colour of glass.</p>
+          </div>
+        </article>
+        <article class="dest-card" data-dest="sacred-valley" data-keys="nature culture" data-reveal>
+          <div class="media media--no-label"><img src="images/sacred-valley/hero.jpg" alt="" loading="lazy" decoding="async"></div>
+          <div class="dest-card__body">
+            <p class="dest-card__meta"><span>South America · Peru</span><span>Best May–Sep</span></p>
+            <h2 class="dest-card__title"><a href="destinations/sacred-valley.html">Cusco &amp; the Sacred Valley<span class="arrow" aria-hidden="true">→</span></a></h2>
+            <p class="dest-card__dek">Inca stonework, Andean markets and the long road to Machu Picchu.</p>
+          </div>
+        </article>
+        <article class="dest-card" data-dest="marrakech" data-keys="culture food" data-reveal>
+          <div class="media media--no-label"><img src="images/marrakech/hero.jpg" alt="" loading="lazy" decoding="async"></div>
+          <div class="dest-card__body">
+            <p class="dest-card__meta"><span>Africa · Morocco</span><span>Best Mar–May · Oct–Nov</span></p>
+            <h2 class="dest-card__title"><a href="destinations/marrakech.html">Marrakech<span class="arrow" aria-hidden="true">→</span></a></h2>
+            <p class="dest-card__dek">Rose-red walls, rooftop sunsets and the Atlas on the horizon.</p>
+          </div>
+        </article>
+        <article class="dest-card" data-dest="oaxaca" data-keys="food culture" data-reveal>
+          <div class="media media--no-label"><img src="images/oaxaca/hero.jpg" alt="" loading="lazy" decoding="async"></div>
+          <div class="dest-card__body">
+            <p class="dest-card__meta"><span>North America · Mexico</span><span>Best Oct–Nov · Jul</span></p>
+            <h2 class="dest-card__title"><a href="destinations/oaxaca.html">Oaxaca<span class="arrow" aria-hidden="true">→</span></a></h2>
+            <p class="dest-card__dek">Mole, mezcal and marigolds in Mexico's most soulful city.</p>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
 
-    <p class="franzjosefglacier">FRANZ JOSEF GLACIER</p>
-    <img src="images/franzjosefglacier.webp" class="franz">
-    <p class="franzword">
-        Franz Josef Glacier is located at South West Land on the West Coast of New Zealand.
-        It's a glacier that's accessible for the tourist. In fact, Josef Franz Glacier is the most
-        publicly-accessible glacier in the world. Additionally, It's also a good destination for
-        the tourists who will go in the New Zealand. Franz Josef Glacier is indeed good
-        because of its snow in which you can play as well as enjoy.
-    </p>
-
-    <p class="queenstown">QUEENSTOWN</p>
-    <img src="images/queenstown.png" class="queens">
-    <p class="queensword">
-        Quenstown is located at Otago, South Island New Zealand. It's a good destination for
-        tourists in which, they can do activities such as, cycling in terrain, hot pools, mountain
-        hiking and skydiving. Also, it's a peaceful place that's designed for the people who
-        wants to enjoy and quiet vacation.
-    </p>
-
-    <p class="canterburymuseum">CANTERBURY MUSEUM</p>
-    <img src="images/canterbury.jpg" class="canter">
-    <p class="canterword">
-        Canterbury Museum is located at Central City of Christchurch, New Zealand. It's a
-        very recommend destination for tourists who likes artifacts and history. Also,
-        Canterybury Museum have many historic artifacts from the roman era up to modern
-        era. This museum preserves extinct animals as well as, transportation machine like
-        motors.
-    </p>
-
-    <p class="fiordlandnationalpark">FIORDLAND NATIONAL PARK</p>
-    <img src="images/fiordland.jpg" class="fiord">
-    <p class="fiordword">
-        Fiordland National Park is located at Little Park Lane, Te Anau South Island,
-        New Zealand. It's a park that's very beautiful in which is very good for the tourists.
-        This park has waterfalls, lakes, forests and many more. The tourists won't be bored
-        while taking a walk in this park. Also, this is a pure nature environment in which, is
-        recommended for nature lover tourists.
-    </p>
-    
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <section class="section section--sunk" aria-labelledby="when">
+      <div class="container">
+      <div class="section-head" data-reveal>
+        <div class="section-head__text">
+          <p class="eyebrow">Seasonal planner</p>
+          <h2 id="when">When to go</h2>
+          <p>The months when each destination is at its best, give or take a little weather.</p>
+        </div>
+      </div>
+        <div class="season-table-wrap" data-reveal tabindex="0" role="region" aria-labelledby="when">
+          <table class="season-table">
+            <caption>Months marked “Best” have the most reliable weather or a festival worth timing a trip around.</caption>
+            <thead><tr><th scope="col">Destination</th><th scope="col"><abbr title="January">Jan</abbr></th><th scope="col"><abbr title="February">Feb</abbr></th><th scope="col"><abbr title="March">Mar</abbr></th><th scope="col"><abbr title="April">Apr</abbr></th><th scope="col"><abbr title="May">May</abbr></th><th scope="col"><abbr title="June">Jun</abbr></th><th scope="col"><abbr title="July">Jul</abbr></th><th scope="col"><abbr title="August">Aug</abbr></th><th scope="col"><abbr title="September">Sep</abbr></th><th scope="col"><abbr title="October">Oct</abbr></th><th scope="col"><abbr title="November">Nov</abbr></th><th scope="col"><abbr title="December">Dec</abbr></th></tr></thead>
+            <tbody>
+              <tr data-dest="new-zealand"><th scope="row"><a href="destinations/new-zealand.html">New Zealand</a></th><td><span class="dot dot--best" aria-hidden="true"></span><span class="visually-hidden">Best</span></td><td><span class="dot dot--best" aria-hidden="true"></span><span class="visually-hidden">Best</span></td><td><span class="dot dot--best" aria-hidden="true"></span><span class="visually-hidden">Best</span></td><td><span class="dot dot--good" aria-hidden="true"></span><span class="visually-hidden">Good</span></td><td><span class="dot dot--good" aria-hidden="true"></span><span class="visually-hidden">Good</span></td><td><span class="dot dot--good" aria-hidden="true"></span><span class="visually-hidden">Good</span></td><td><span class="dot dot--good" aria-hidden="true"></span><span class="visually-hidden">Good</span></td><td><span class="dot dot--good" aria-hidden="true"></span><span class="visually-hidden">Good</span></td><td><span class="dot dot--good" aria-hidden="true"></span><span class="visually-hidden">Good</span></td><td><span class="dot dot--good" aria-hidden="true"></span><span class="visually-hidden">Good</span></td><td><span class="dot dot--best" aria-hidden="true"></span><span class="visually-hidden">Best</span></td><td><span class="dot dot--best" aria-hidden="true"></span><span class="visually-hidden">Best</span></td></tr>
+              <tr data-dest="kyoto"><th scope="row"><a href="destinations/kyoto.html">Kyoto</a></th><td><span class="dot dot--good" aria-hidden="true"></span><span class="visually-hidden">Good</span></td><td><span class="dot dot--good" aria-hidden="true"></span><span class="visually-hidden">Good</span></td><td><span class="dot dot--best" aria-hidden="true"></span><span class="visually-hidden">Best</span></td><td><span class="dot dot--best" aria-hidden="true"></span><span class="visually-hidden">Best</span></td><td><span class="dot dot--good" aria-hidden="true"></span><span class="visually-hidden">Good</span></td><td><span class="dot dot--off" aria-hidden="true"></span><span class="visually-hidden">Off-season</span></td><td><span class="dot dot--off" aria-hidden="true"></span><span class="visually-hidden">Off-season</span></td><td><span class="dot dot--off" aria-hidden="true"></span><span class="visually-hidden">Off-season</span></td><td><span class="dot dot--good" aria-hidden="true"></span><span class="visually-hidden">Good</span></td><td><span class="dot dot--good" aria-hidden="true"></span><span class="visually-hidden">Good</span></td><td><span class="dot dot--best" aria-hidden="true"></span><span class="visually-hidden">Best</span></td><td><span class="dot dot--good" aria-hidden="true"></span><span class="visually-hidden">Good</span></td></tr>
+              <tr data-dest="amalfi-coast"><th scope="row"><a href="destinations/amalfi-coast.html">Amalfi Coast</a></th><td><span class="dot dot--off" aria-hidden="true"></span><span class="visually-hidden">Off-season</span></td><td><span class="dot dot--off" aria-hidden="true"></span><span class="visually-hidden">Off-season</span></td><td><span class="dot dot--off" aria-hidden="true"></span><span class="visually-hidden">Off-season</span></td><td><span class="dot dot--good" aria-hidden="true"></span><span class="visually-hidden">Good</span></td><td><span class="dot dot--best" aria-hidden="true"></span><span class="visually-hidden">Best</span></td><td><span class="dot dot--best" aria-hidden="true"></span><span class="visually-hidden">Best</span></td><td><span class="dot dot--good" aria-hidden="true"></span><span class="visually-hidden">Good</span></td><td><span class="dot dot--good" aria-hidden="true"></span><span class="visually-hidden">Good</span></td><td><span class="dot dot--best" aria-hidden="true"></span><span class="visually-hidden">Best</span></td><td><span class="dot dot--good" aria-hidden="true"></span><span class="visually-hidden">Good</span></td><td><span class="dot dot--off" aria-hidden="true"></span><span class="visually-hidden">Off-season</span></td><td><span class="dot dot--off" aria-hidden="true"></span><span class="visually-hidden">Off-season</span></td></tr>
+              <tr data-dest="sacred-valley"><th scope="row"><a href="destinations/sacred-valley.html">Sacred Valley</a></th><td><span class="dot dot--off" aria-hidden="true"></span><span class="visually-hidden">Off-season</span></td><td><span class="dot dot--off" aria-hidden="true"></span><span class="visually-hidden">Off-season</span></td><td><span class="dot dot--off" aria-hidden="true"></span><span class="visually-hidden">Off-season</span></td><td><span class="dot dot--good" aria-hidden="true"></span><span class="visually-hidden">Good</span></td><td><span class="dot dot--best" aria-hidden="true"></span><span class="visually-hidden">Best</span></td><td><span class="dot dot--best" aria-hidden="true"></span><span class="visually-hidden">Best</span></td><td><span class="dot dot--best" aria-hidden="true"></span><span class="visually-hidden">Best</span></td><td><span class="dot dot--best" aria-hidden="true"></span><span class="visually-hidden">Best</span></td><td><span class="dot dot--best" aria-hidden="true"></span><span class="visually-hidden">Best</span></td><td><span class="dot dot--good" aria-hidden="true"></span><span class="visually-hidden">Good</span></td><td><span class="dot dot--good" aria-hidden="true"></span><span class="visually-hidden">Good</span></td><td><span class="dot dot--off" aria-hidden="true"></span><span class="visually-hidden">Off-season</span></td></tr>
+              <tr data-dest="marrakech"><th scope="row"><a href="destinations/marrakech.html">Marrakech</a></th><td><span class="dot dot--good" aria-hidden="true"></span><span class="visually-hidden">Good</span></td><td><span class="dot dot--good" aria-hidden="true"></span><span class="visually-hidden">Good</span></td><td><span class="dot dot--best" aria-hidden="true"></span><span class="visually-hidden">Best</span></td><td><span class="dot dot--best" aria-hidden="true"></span><span class="visually-hidden">Best</span></td><td><span class="dot dot--best" aria-hidden="true"></span><span class="visually-hidden">Best</span></td><td><span class="dot dot--good" aria-hidden="true"></span><span class="visually-hidden">Good</span></td><td><span class="dot dot--off" aria-hidden="true"></span><span class="visually-hidden">Off-season</span></td><td><span class="dot dot--off" aria-hidden="true"></span><span class="visually-hidden">Off-season</span></td><td><span class="dot dot--good" aria-hidden="true"></span><span class="visually-hidden">Good</span></td><td><span class="dot dot--best" aria-hidden="true"></span><span class="visually-hidden">Best</span></td><td><span class="dot dot--best" aria-hidden="true"></span><span class="visually-hidden">Best</span></td><td><span class="dot dot--good" aria-hidden="true"></span><span class="visually-hidden">Good</span></td></tr>
+              <tr data-dest="oaxaca"><th scope="row"><a href="destinations/oaxaca.html">Oaxaca</a></th><td><span class="dot dot--good" aria-hidden="true"></span><span class="visually-hidden">Good</span></td><td><span class="dot dot--good" aria-hidden="true"></span><span class="visually-hidden">Good</span></td><td><span class="dot dot--good" aria-hidden="true"></span><span class="visually-hidden">Good</span></td><td><span class="dot dot--good" aria-hidden="true"></span><span class="visually-hidden">Good</span></td><td><span class="dot dot--off" aria-hidden="true"></span><span class="visually-hidden">Off-season</span></td><td><span class="dot dot--off" aria-hidden="true"></span><span class="visually-hidden">Off-season</span></td><td><span class="dot dot--good" aria-hidden="true"></span><span class="visually-hidden">Good</span></td><td><span class="dot dot--off" aria-hidden="true"></span><span class="visually-hidden">Off-season</span></td><td><span class="dot dot--off" aria-hidden="true"></span><span class="visually-hidden">Off-season</span></td><td><span class="dot dot--best" aria-hidden="true"></span><span class="visually-hidden">Best</span></td><td><span class="dot dot--best" aria-hidden="true"></span><span class="visually-hidden">Best</span></td><td><span class="dot dot--good" aria-hidden="true"></span><span class="visually-hidden">Good</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="legend" aria-hidden="true">
+          <span><span class="dot dot--best"></span>Best</span>
+          <span><span class="dot dot--good"></span>Good</span>
+          <span><span class="dot dot--off"></span>Off-season</span>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="grid footer__top">
+        <div class="footer__brand">
+          <a class="wordmark" href="index.html" aria-label="Far Afield, home"><span class="wordmark__mark" aria-hidden="true"></span>Far <em>Afield</em></a>
+          <p>A journal of slow travel: long stays, good food, and the practical notes we wish we'd had before we went.</p>
+        </div>
+        <div class="footer__col">
+          <h2>Destinations</h2>
+          <ul role="list">
+            <li><a href="destinations/new-zealand.html">New Zealand</a></li>
+            <li><a href="destinations/kyoto.html">Kyoto</a></li>
+            <li><a href="destinations/amalfi-coast.html">Amalfi Coast</a></li>
+            <li><a href="destinations/sacred-valley.html">Cusco &amp; the Sacred Valley</a></li>
+            <li><a href="destinations/marrakech.html">Marrakech</a></li>
+            <li><a href="destinations/oaxaca.html">Oaxaca</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h2>Journal</h2>
+          <ul role="list">
+            <li><a href="destination.html">All destinations</a></li>
+            <li><a href="destination.html#when">When to go</a></li>
+            <li><a href="culture.html">Culture</a></li>
+            <li><a href="food.html">Food</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h2>Far Afield</h2>
+          <ul role="list">
+            <li><a href="about.html">About</a></li>
+            <li><a href="about.html#how-we-travel">How we travel</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> Far Afield. Travel details change, so check before you go.</p>
+        <a class="back-to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

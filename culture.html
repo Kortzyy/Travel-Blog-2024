@@ -1,83 +1,222 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-    <title>Your Creative Travel Blog</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Culture | Far Afield</title>
+  <meta name="description" content="Haka, hongi, the way of tea, Inti Raymi, Día de Muertos and more: culture stories from six destinations.">
+  <meta name="theme-color" content="#F7F3EC">
+  <meta property="og:title" content="Culture | Far Afield">
+  <meta property="og:description" content="Haka, hongi, the way of tea, Inti Raymi, Día de Muertos and more: culture stories from six destinations.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Inter:wght@400..600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="js/main.js" defer></script>
 </head>
-
-<body style="
-    background: linear-gradient(rgba(12, 12, 12, 0.7), rgba(32, 32, 32, 0.7)),
-    url(images/cubg.jpg);
-    background-repeat: no-repeat;
-    background-size: cover;
-    height: 100vh;
-    width: 100%;
-    background-attachment: fixed;
-">
-
-    <p class="cu">CULTURES</p>
-
-    <header class="top">
-        <a href="index.html" class="title">Let's Travel</a>
-
-        <div class="navbar">
-            <a href="index.html">HOME</a>
-            <a href="destination.html">DESTINATIONS</a>
-            <a href="culture.html">CULTURES</a>
-            <a href="food.html">FOODS</a>
-            <a href="about.html">ABOUT</a>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="wordmark" href="index.html" aria-label="Far Afield, home"><span class="wordmark__mark" aria-hidden="true"></span>Far <em>Afield</em></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle__label">Menu</span><span class="nav-toggle__bars" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul class="site-nav__list" role="list">
+          <li><a class="site-nav__link" href="destination.html">Destinations</a></li>
+          <li><a class="site-nav__link" href="culture.html" aria-current="page">Culture</a></li>
+          <li><a class="site-nav__link" href="food.html">Food</a></li>
+          <li><a class="site-nav__link" href="about.html">About</a></li>
+        </ul>
+        <p class="site-nav__meta">Six destinations · six continents · one slow pace</p>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-head" aria-labelledby="page-title">
+      <div class="container">
+        <div class="grid">
+          <div class="page-head__text" data-reveal>
+            <p class="eyebrow">Culture</p>
+            <h1 id="page-title">Customs worth <em>understanding</em></h1>
+            <p class="page-head__dek">Greetings, ceremonies, crafts and festivals from all six destinations, with how to experience each one respectfully.</p>
+          </div>
+          <div class="page-head__mosaic" aria-hidden="true" data-reveal>
+            <div class="media media--no-label" data-dest="new-zealand"><img src="images/new-zealand/kapa-haka.webp" alt="" loading="lazy" decoding="async"></div>
+            <div class="media media--no-label" data-dest="kyoto"><img src="images/kyoto/tea-ceremony.jpg" alt="" loading="lazy" decoding="async"></div>
+            <div class="media media--no-label" data-dest="oaxaca"><img src="images/oaxaca/dia-de-muertos.jpg" alt="" loading="lazy" decoding="async"></div>
+          </div>
         </div>
-    </header>
+      </div>
+    </section>
 
-    <p class="haka">HAKA</p>
-    <img src="images/haka.jpg" class="hak">
-    <p class="hakaword">
-        Haka is a traditional war dance in the New Zealand that's performed in any
-        ocassions like, rugby sports, basketball, volleyball, war, and event. It's a dance
-        that gives them strength and momentum. Additionally, it's an art that's passed
-        from generations to generations.
-    </p>
-
-    <p class="hangi">HANGI</p>
-    <img src="images/hangi.webp" class="han">
-    <p class="hanword">
-        Hangi is a traditional cooking method for food. It uses hot rocks, in an oven
-        under the soil called pit oven. Hangi method is used on special occasions like,
-        birthday, new year, christmas, and many events. It's a unique style of cooking
-        that may intrigued the tourists.
-    </p>
-
-    <p class="communication">GREETING KISS</p>
-    <img src="images/greeting.jpg" class="commu">
-    <p class="commuword">
-        New Zealand's people are called Kiwi, They have a unique kind of greetings
-        which are kissing. This kind of action is very normal to them because it's their
-        culture. So, if you're a tourist in New Zealand, you may encounter this kind of
-        greeting.
-    </p>
-
-    <p class="wharewhakairo">WHARE WHAKAIRO</p>
-    <img src="images/wharewhakairo.jpg" class="whare">
-    <p class="whareword">
-        Whare Whakairo is a traditional arts in New Zealand in which, focused on wood
-        carving, weaving and drawings for house decorations. It's very popular in the
-        New Zealand, in fact many people are going to the country just to see Whare
-        Whakairo design. It's recommended to the tourists who loves art.
-    </p>
-
-    <p class="music">MUSIC</p>
-    <img src="images/muisc.webp" class="mus">
-    <p class="musicword">
-        Music is one of the culture of the Kiwis, It's very important to them to play
-        music to honor their ancestors. New Zealand's music is influenced by European
-        people, Their music is more on chanting and dancing with the help of their
-        traditional instruments. Tourists who loves music are encouraged to listen to
-        their culture songs to hear unique songs.
-    </p>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <section class="section section--tight" aria-labelledby="stories-title" style="padding-top:0">
+      <div class="container">
+        <h2 class="visually-hidden" id="stories-title">All stories</h2>
+        <div class="filters" role="group" aria-label="Filter stories by destination" data-filter-group="stories" data-filter-status="stories-status" data-noun="stories">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">All <span class="chip__count">15</span></button>
+          <button class="chip" type="button" data-filter="new-zealand" data-name="New Zealand" data-dest="new-zealand" aria-pressed="false"><span class="chip__dot" aria-hidden="true"></span>New Zealand <span class="chip__count">4</span></button>
+          <button class="chip" type="button" data-filter="kyoto" data-name="Kyoto" data-dest="kyoto" aria-pressed="false"><span class="chip__dot" aria-hidden="true"></span>Kyoto <span class="chip__count">2</span></button>
+          <button class="chip" type="button" data-filter="amalfi-coast" data-name="Amalfi Coast" data-dest="amalfi-coast" aria-pressed="false"><span class="chip__dot" aria-hidden="true"></span>Amalfi Coast <span class="chip__count">2</span></button>
+          <button class="chip" type="button" data-filter="sacred-valley" data-name="Cusco &amp; the Sacred Valley" data-dest="sacred-valley" aria-pressed="false"><span class="chip__dot" aria-hidden="true"></span>Sacred Valley <span class="chip__count">2</span></button>
+          <button class="chip" type="button" data-filter="marrakech" data-name="Marrakech" data-dest="marrakech" aria-pressed="false"><span class="chip__dot" aria-hidden="true"></span>Marrakech <span class="chip__count">2</span></button>
+          <button class="chip" type="button" data-filter="oaxaca" data-name="Oaxaca" data-dest="oaxaca" aria-pressed="false"><span class="chip__dot" aria-hidden="true"></span>Oaxaca <span class="chip__count">3</span></button>
+        </div>
+        <p class="filter-status" id="stories-status" role="status" aria-live="polite"></p>
+        <div class="story-grid" id="stories" data-reveal-group>
+        <article class="story-card" data-dest="new-zealand" data-keys="new-zealand" data-reveal>
+          <div class="media"><img src="images/new-zealand/haka.webp" alt="A rugby team in black performing the haka before kick-off" loading="lazy" decoding="async"></div>
+          <a class="story-card__tag" href="destinations/new-zealand.html"><span class="chip__dot" aria-hidden="true"></span>New Zealand, Aotearoa</a>
+          <h3>Haka <small>Ancestral challenge, living art</small></h3>
+          <p>A haka is a Māori posture dance of chanting, stamping, widened eyes and bared tongues. It is performed to welcome guests, honour the dead, celebrate or lay down a challenge. The best known, Ka Mate, was composed by the Ngāti Toa chief Te Rauparaha in the early nineteenth century and is performed by the All Blacks before test matches.</p>
+          <p class="story-card__where"><strong>Where:</strong> Te Puia and Whakarewarewa, Rotorua</p>
+        </article>
+        <article class="story-card" data-dest="new-zealand" data-keys="new-zealand" data-reveal>
+          <div class="media"><img src="images/new-zealand/hongi.webp" alt="Two people sharing a hongi, foreheads and noses pressed together" loading="lazy" decoding="async"></div>
+          <a class="story-card__tag" href="destinations/new-zealand.html"><span class="chip__dot" aria-hidden="true"></span>New Zealand, Aotearoa</a>
+          <h3>Hongi <small>The shared breath</small></h3>
+          <p>The traditional Māori greeting is a pressing of noses and foreheads, through which hosts and guests share hā, the breath of life. It often follows the pōwhiri, the formal welcome onto a marae, after which visitors are no longer strangers.</p>
+          <p class="story-card__where"><strong>Where:</strong> Marae welcomes and cultural experiences across the North Island</p>
+        </article>
+        <article class="story-card" data-dest="new-zealand" data-keys="new-zealand" data-reveal>
+          <div class="media"><img src="images/new-zealand/whare-whakairo.webp" alt="An intricately carved whare whakairo, or meeting house" loading="lazy" decoding="async"></div>
+          <a class="story-card__tag" href="destinations/new-zealand.html"><span class="chip__dot" aria-hidden="true"></span>New Zealand, Aotearoa</a>
+          <h3>Whare whakairo <small>A house that is an ancestor</small></h3>
+          <p>The carved meeting house at the heart of a marae represents an ancestor's body. The koruru at the gable is the face, the bargeboards are outstretched arms, the ridgepole is the spine and the rafters are ribs. Every panel records whakapapa (genealogy) and story.</p>
+          <p class="story-card__where"><strong>Where:</strong> Te Papa in Wellington, Auckland Museum and the carving school at Te Puia</p>
+        </article>
+        <article class="story-card" data-dest="new-zealand" data-keys="new-zealand" data-reveal>
+          <div class="media"><img src="images/new-zealand/kapa-haka.webp" alt="Kapa haka performers in traditional dress on stage" loading="lazy" decoding="async"></div>
+          <a class="story-card__tag" href="destinations/new-zealand.html"><span class="chip__dot" aria-hidden="true"></span>New Zealand, Aotearoa</a>
+          <h3>Kapa haka &amp; waiata <small>Song as memory</small></h3>
+          <p>Kapa haka brings together song (waiata), haka and poi in performance, carrying genealogy, history and lament from one generation to the next. Taonga pūoro, traditional instruments of wood, bone and stone such as the kōauau flute, are enjoying a revival.</p>
+          <p class="story-card__where"><strong>Where:</strong> Te Matatini, the national kapa haka festival, held every two years</p>
+        </article>
+        <article class="story-card" data-dest="kyoto" data-keys="kyoto" data-reveal>
+          <div class="media"><img src="images/kyoto/tea-ceremony.jpg" alt="A host whisking matcha during a tea ceremony in a tatami room" loading="lazy" decoding="async"></div>
+          <a class="story-card__tag" href="destinations/kyoto.html"><span class="chip__dot" aria-hidden="true"></span>Kyoto, Japan</a>
+          <h3>Chadō <small>The way of tea</small></h3>
+          <p>Shaped by the tea master Sen no Rikyū in the sixteenth century, the tea ceremony turns preparing and drinking a bowl of matcha into a study in attention. Every gesture is choreographed and every utensil chosen for the season. The three main Senke schools of tea are still based in Kyoto.</p>
+          <p class="story-card__where"><strong>Where:</strong> Small-group ceremonies in Gion and Higashiyama, or tea houses in nearby Uji</p>
+        </article>
+        <article class="story-card" data-dest="kyoto" data-keys="kyoto" data-reveal>
+          <div class="media"><img src="images/kyoto/geiko.jpg" alt="A maiko in a patterned kimono walking a lantern-lit lane" loading="lazy" decoding="async"></div>
+          <a class="story-card__tag" href="destinations/kyoto.html"><span class="chip__dot" aria-hidden="true"></span>Kyoto, Japan</a>
+          <h3>Geiko &amp; maiko <small>The flower towns</small></h3>
+          <p>Kyoto's geiko (the local word for geisha) and apprentice maiko train for years in dance, music and the art of conversation. They work in the city's hanamachi, the &quot;flower towns&quot;. The kindest way to see them is at the spring dances, rather than by chasing them for photographs in the street.</p>
+          <p class="story-card__where"><strong>Where:</strong> The Miyako Odori and other public dances each spring</p>
+        </article>
+        <article class="story-card" data-dest="amalfi-coast" data-keys="amalfi-coast" data-reveal>
+          <div class="media"><img src="images/amalfi-coast/vietri-ceramics.jpg" alt="Shelves of hand-painted majolica plates in a Vietri workshop" loading="lazy" decoding="async"></div>
+          <a class="story-card__tag" href="destinations/amalfi-coast.html"><span class="chip__dot" aria-hidden="true"></span>Amalfi Coast, Italy</a>
+          <h3>Vietri ceramics <small>Majolica by the sea</small></h3>
+          <p>At the coast's eastern end, Vietri sul Mare has fired majolica for centuries. The church dome and the shopfronts are clad in tiles glazed lemon yellow, cobalt and green, and the workshops still paint by hand, as they always have.</p>
+          <p class="story-card__where"><strong>Where:</strong> Vietri sul Mare, a short hop from Salerno</p>
+        </article>
+        <article class="story-card" data-dest="amalfi-coast" data-keys="amalfi-coast" data-reveal>
+          <div class="media"><img src="images/amalfi-coast/sant-andrea.jpg" alt="A procession carrying a saint's statue up the steps of Amalfi Cathedral" loading="lazy" decoding="async"></div>
+          <a class="story-card__tag" href="destinations/amalfi-coast.html"><span class="chip__dot" aria-hidden="true"></span>Amalfi Coast, Italy</a>
+          <h3>The feast of Sant'Andrea <small>A saint carried at a run</small></h3>
+          <p>Amalfi's patron saint, whose relics rest in the cathedral crypt, is honoured on 27 June and 30 November. Bearers carry his statue through town, then race it up the cathedral's steep staircase to the cheers of the crowd.</p>
+          <p class="story-card__where"><strong>Where:</strong> Amalfi, 27 June and 30 November</p>
+        </article>
+        <article class="story-card" data-dest="sacred-valley" data-keys="sacred-valley" data-reveal>
+          <div class="media"><img src="images/sacred-valley/inti-raymi.jpg" alt="Performers in Inca costume at the Inti Raymi ceremony at Sacsayhuamán" loading="lazy" decoding="async"></div>
+          <a class="story-card__tag" href="destinations/sacred-valley.html"><span class="chip__dot" aria-hidden="true"></span>Cusco &amp; the Sacred Valley, Peru</a>
+          <h3>Inti Raymi <small>Festival of the sun</small></h3>
+          <p>Every 24 June, around the southern winter solstice, Cusco re-enacts the Inca festival of the sun. Hundreds of performers process from the Qorikancha through the Plaza de Armas to the great walls of Sacsayhuamán.</p>
+          <p class="story-card__where"><strong>Where:</strong> Cusco and Sacsayhuamán, 24 June</p>
+        </article>
+        <article class="story-card" data-dest="sacred-valley" data-keys="sacred-valley" data-reveal>
+          <div class="media"><img src="images/sacred-valley/weaving.jpg" alt="Hands weaving a patterned textile on a backstrap loom" loading="lazy" decoding="async"></div>
+          <a class="story-card__tag" href="destinations/sacred-valley.html"><span class="chip__dot" aria-hidden="true"></span>Cusco &amp; the Sacred Valley, Peru</a>
+          <h3>Andean weaving <small>Cloth that tells you where you're from</small></h3>
+          <p>In highland villages, weavers spin alpaca and sheep's wool, dye it with plants, minerals and cochineal, and weave patterns specific to their community. A good weaving can take months, and cooperatives help keep the skills, and the income, in local hands.</p>
+          <p class="story-card__where"><strong>Where:</strong> Weaving cooperatives in Chinchero, and the Center for Traditional Textiles in Cusco</p>
+        </article>
+        <article class="story-card" data-dest="marrakech" data-keys="marrakech" data-reveal>
+          <div class="media"><img src="images/marrakech/halqa.jpg" alt="A crowd gathered in a circle around a storyteller in Jemaa el-Fnaa" loading="lazy" decoding="async"></div>
+          <a class="story-card__tag" href="destinations/marrakech.html"><span class="chip__dot" aria-hidden="true"></span>Marrakech, Morocco</a>
+          <h3>The halqa <small>Storytellers of Jemaa el-Fnaa</small></h3>
+          <p>As evening falls, circles (halqa) form around storytellers, musicians and healers in the city's great square. It's a tradition of oral performance so vital that UNESCO named the square's cultural space one of the first masterpieces of intangible heritage.</p>
+          <p class="story-card__where"><strong>Where:</strong> Jemaa el-Fnaa, from late afternoon</p>
+        </article>
+        <article class="story-card" data-dest="marrakech" data-keys="marrakech" data-reveal>
+          <div class="media"><img src="images/marrakech/hammam.jpg" alt="Light falling through star-shaped openings in a hammam dome" loading="lazy" decoding="async"></div>
+          <a class="story-card__tag" href="destinations/marrakech.html"><span class="chip__dot" aria-hidden="true"></span>Marrakech, Morocco</a>
+          <h3>The hammam <small>Steam, black soap and a scrub</small></h3>
+          <p>The neighbourhood hammam is as much a social space as a bathhouse. You sweat in the steam, lather up with savon beldi (black olive soap) and are scrubbed with a kessa glove until your skin squeaks. Men and women bathe separately.</p>
+          <p class="story-card__where"><strong>Where:</strong> Local hammams across the medina, or a spa hammam for a gentler start</p>
+        </article>
+        <article class="story-card" data-dest="oaxaca" data-keys="oaxaca" data-reveal>
+          <div class="media"><img src="images/oaxaca/dia-de-muertos.jpg" alt="A cemetery glowing with candles and marigolds at night" loading="lazy" decoding="async"></div>
+          <a class="story-card__tag" href="destinations/oaxaca.html"><span class="chip__dot" aria-hidden="true"></span>Oaxaca, Mexico</a>
+          <h3>Día de Muertos <small>When the dead come home</small></h3>
+          <p>Between 31 October and 2 November, families build ofrendas (altars) with marigolds, candles, pan de muerto and photographs of the departed, then keep candlelit vigils at the graves. The festivity is on UNESCO's list of intangible cultural heritage.</p>
+          <p class="story-card__where"><strong>Where:</strong> Family altars across the city and candlelit cemetery vigils in Xoxocotlán</p>
+        </article>
+        <article class="story-card" data-dest="oaxaca" data-keys="oaxaca" data-reveal>
+          <div class="media"><img src="images/oaxaca/guelaguetza.jpg" alt="Dancers in embroidered dresses spinning during the Guelaguetza" loading="lazy" decoding="async"></div>
+          <a class="story-card__tag" href="destinations/oaxaca.html"><span class="chip__dot" aria-hidden="true"></span>Oaxaca, Mexico</a>
+          <h3>Guelaguetza <small>The festival of giving</small></h3>
+          <p>Every July, dance troupes from Oaxaca's regions gather in the open-air auditorium on the Cerro del Fortín to perform in their communities' dress. Guelaguetza is a Zapotec word for reciprocal giving, so at the end of each dance the performers throw gifts to the crowd.</p>
+          <p class="story-card__where"><strong>Where:</strong> Auditorio Guelaguetza, two Mondays in late July</p>
+        </article>
+        <article class="story-card" data-dest="oaxaca" data-keys="oaxaca" data-reveal>
+          <div class="media"><img src="images/oaxaca/alebrijes.jpg" alt="A brightly patterned wooden alebrije carving of a jaguar" loading="lazy" decoding="async"></div>
+          <a class="story-card__tag" href="destinations/oaxaca.html"><span class="chip__dot" aria-hidden="true"></span>Oaxaca, Mexico</a>
+          <h3>Alebrijes <small>Creatures from a dream</small></h3>
+          <p>These fantastical creatures began as papier-mâché figures in Mexico City. Oaxacan carvers reimagined them in copal wood, painted in dizzying patterns, and whole villages now make them.</p>
+          <p class="story-card__where"><strong>Where:</strong> Workshops in San Martín Tilcajete and San Antonio Arrazola</p>
+        </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="grid footer__top">
+        <div class="footer__brand">
+          <a class="wordmark" href="index.html" aria-label="Far Afield, home"><span class="wordmark__mark" aria-hidden="true"></span>Far <em>Afield</em></a>
+          <p>A journal of slow travel: long stays, good food, and the practical notes we wish we'd had before we went.</p>
+        </div>
+        <div class="footer__col">
+          <h2>Destinations</h2>
+          <ul role="list">
+            <li><a href="destinations/new-zealand.html">New Zealand</a></li>
+            <li><a href="destinations/kyoto.html">Kyoto</a></li>
+            <li><a href="destinations/amalfi-coast.html">Amalfi Coast</a></li>
+            <li><a href="destinations/sacred-valley.html">Cusco &amp; the Sacred Valley</a></li>
+            <li><a href="destinations/marrakech.html">Marrakech</a></li>
+            <li><a href="destinations/oaxaca.html">Oaxaca</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h2>Journal</h2>
+          <ul role="list">
+            <li><a href="destination.html">All destinations</a></li>
+            <li><a href="destination.html#when">When to go</a></li>
+            <li><a href="culture.html">Culture</a></li>
+            <li><a href="food.html">Food</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h2>Far Afield</h2>
+          <ul role="list">
+            <li><a href="about.html">About</a></li>
+            <li><a href="about.html#how-we-travel">How we travel</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> Far Afield. Travel details change, so check before you go.</p>
+        <a class="back-to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

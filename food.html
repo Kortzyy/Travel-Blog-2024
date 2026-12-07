@@ -1,83 +1,236 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-    <title>Your Creative Travel Blog</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Food | Far Afield</title>
+  <meta name="description" content="Pavlova, hāngī, kaiseki, scialatielli, pachamanca, tanjia and mole negro: food stories from six destinations.">
+  <meta name="theme-color" content="#F7F3EC">
+  <meta property="og:title" content="Food | Far Afield">
+  <meta property="og:description" content="Pavlova, hāngī, kaiseki, scialatielli, pachamanca, tanjia and mole negro: food stories from six destinations.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Inter:wght@400..600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="js/main.js" defer></script>
 </head>
-
-<body style="
-    background: linear-gradient(rgba(12, 12, 12, 0.7), rgba(32, 32, 32, 0.7)),
-    url(images/foodbg.webp);
-    background-repeat: no-repeat;
-    background-size: cover;
-    height: 100vh;
-    width: 100%;
-    background-attachment: fixed;
-">
-
-    <p class="fo">FOODS</p>
-
-    <header class="top">
-        <a href="index.html" class="title">Let's Travel</a>
-
-        <div class="navbar">
-            <a href="index.html">HOME</a>
-            <a href="destination.html">DESTINATIONS</a>
-            <a href="culture.html">CULTURES</a>
-            <a href="food.html">FOODS</a>
-            <a href="about.html">ABOUT</a>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="wordmark" href="index.html" aria-label="Far Afield, home"><span class="wordmark__mark" aria-hidden="true"></span>Far <em>Afield</em></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle__label">Menu</span><span class="nav-toggle__bars" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul class="site-nav__list" role="list">
+          <li><a class="site-nav__link" href="destination.html">Destinations</a></li>
+          <li><a class="site-nav__link" href="culture.html">Culture</a></li>
+          <li><a class="site-nav__link" href="food.html" aria-current="page">Food</a></li>
+          <li><a class="site-nav__link" href="about.html">About</a></li>
+        </ul>
+        <p class="site-nav__meta">Six destinations · six continents · one slow pace</p>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-head" aria-labelledby="page-title">
+      <div class="container">
+        <div class="grid">
+          <div class="page-head__text" data-reveal>
+            <p class="eyebrow">Food</p>
+            <h1 id="page-title">Eat like you <em>live there</em></h1>
+            <p class="page-head__dek">Dishes worth building a day around, from New Zealand pavlova to Oaxacan mole, and exactly where to find them.</p>
+          </div>
+          <div class="page-head__mosaic" aria-hidden="true" data-reveal>
+            <div class="media media--no-label" data-dest="new-zealand"><img src="images/new-zealand/whitebait-fritters.webp" alt="" loading="lazy" decoding="async"></div>
+            <div class="media media--no-label" data-dest="marrakech"><img src="images/marrakech/tanjia.jpg" alt="" loading="lazy" decoding="async"></div>
+            <div class="media media--no-label" data-dest="oaxaca"><img src="images/oaxaca/mole-negro.jpg" alt="" loading="lazy" decoding="async"></div>
+          </div>
         </div>
-    </header>
+      </div>
+    </section>
 
-    <p class="pavlova">PAVLOVA</p>
-    <img src="images/pavlova.webp" class="pav">
-    <p class="pavlovaword">
-        Pavlova is considered as New Zealand's national food although, New Zealand
-        doesn't have one. Pavlova is a dessert that's made from fresh fruits as well as,
-        whipped cream. Certainly, this food is very recommended to buy and taste for
-        the tourists.
-    </p>
-
-    <p class="pauaabalone">PAUA (Abalone)</p>
-    <img src="images/paua.jpg" class="paua">
-    <p class="pauaword">
-        Paua is also known as Abalone, it's a snail that's tasty to be considered as
-        delicacy. Paua is often added with spices, flours and eggs to be more delicious.
-        It is indeed delicious to eat if you're here in the New Zealand as well as, it's
-        recommended for the tourists who loves seafoods.
-    </p>
-
-    <p class="kina">KINA</p>
-    <img src="images/kina.jpg" class="kin">
-    <p class="kinaword">
-        Kina is a seafood in New Zealand that's need to be eaten raw. It has a bitter
-        unique flavor, so that's why it's an expensive delicacy but it's worth to eat.
-        Kina's also have different recipes like mixing it with eggs, spices, vegetables
-        and many more. It's good to eat beside the shore to take up the mood.
-    </p>
-
-    <p class="cheeseroll">SOUTHLAND CHEESE ROLL</p>
-    <img src="images/cheeseroll.jpg" class="cheese">
-    <p class="cheeseword">
-        Southland Cheese Roll is look like an ordinary cheese roll but it's not. It is
-        because Southland's Cheese Roll is classified as Southland Sushi.
-        Additionally, It has a various flavors from its spices like: soup mix, pepper
-        mustard and many more. So if the tourists wants sushi, this is recommended
-        for them to eat.
-    </p>
-
-    <p class="whitebait">WHITEBAIT</p>
-    <img src="images/whitebait.jpg" class="white">
-    <p class="whiteword">
-        Whitebait is a delicacy in New Zealand that's made up of whole fish including
-        its bones. It's a food that's good to mix with eggs, vegetables, lemon juice,
-        pepper, and flour so that's why it's delicious. It's a good for breakfast for the
-        tourists, who wants to vacate in the New Zealand for serveral weeks.
-    </p>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <section class="section section--tight" aria-labelledby="stories-title" style="padding-top:0">
+      <div class="container">
+        <h2 class="visually-hidden" id="stories-title">All dishes</h2>
+        <div class="filters" role="group" aria-label="Filter dishes by destination" data-filter-group="stories" data-filter-status="stories-status" data-noun="dishes">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">All <span class="chip__count">17</span></button>
+          <button class="chip" type="button" data-filter="new-zealand" data-name="New Zealand" data-dest="new-zealand" aria-pressed="false"><span class="chip__dot" aria-hidden="true"></span>New Zealand <span class="chip__count">6</span></button>
+          <button class="chip" type="button" data-filter="kyoto" data-name="Kyoto" data-dest="kyoto" aria-pressed="false"><span class="chip__dot" aria-hidden="true"></span>Kyoto <span class="chip__count">2</span></button>
+          <button class="chip" type="button" data-filter="amalfi-coast" data-name="Amalfi Coast" data-dest="amalfi-coast" aria-pressed="false"><span class="chip__dot" aria-hidden="true"></span>Amalfi Coast <span class="chip__count">2</span></button>
+          <button class="chip" type="button" data-filter="sacred-valley" data-name="Cusco &amp; the Sacred Valley" data-dest="sacred-valley" aria-pressed="false"><span class="chip__dot" aria-hidden="true"></span>Sacred Valley <span class="chip__count">2</span></button>
+          <button class="chip" type="button" data-filter="marrakech" data-name="Marrakech" data-dest="marrakech" aria-pressed="false"><span class="chip__dot" aria-hidden="true"></span>Marrakech <span class="chip__count">2</span></button>
+          <button class="chip" type="button" data-filter="oaxaca" data-name="Oaxaca" data-dest="oaxaca" aria-pressed="false"><span class="chip__dot" aria-hidden="true"></span>Oaxaca <span class="chip__count">3</span></button>
+        </div>
+        <p class="filter-status" id="stories-status" role="status" aria-live="polite"></p>
+        <div class="story-grid" id="stories" data-reveal-group>
+        <article class="story-card" data-dest="new-zealand" data-keys="new-zealand" data-reveal>
+          <div class="media"><img src="images/new-zealand/pavlova.webp" alt="A pavlova crowned with whipped cream, berries and mint" loading="lazy" decoding="async"></div>
+          <a class="story-card__tag" href="destinations/new-zealand.html"><span class="chip__dot" aria-hidden="true"></span>New Zealand, Aotearoa</a>
+          <h3>Pavlova <small>The trans-Tasman meringue</small></h3>
+          <p>A crisp meringue shell around a soft, marshmallowy centre, topped with whipped cream and fruit (kiwifruit, if you're doing it properly). It was named after the ballerina Anna Pavlova, who toured in the 1920s, and New Zealand and Australia still argue about who made it first.</p>
+          <p class="story-card__where"><strong>Where:</strong> Christmas tables everywhere, or any good café</p>
+        </article>
+        <article class="story-card" data-dest="new-zealand" data-keys="new-zealand" data-reveal>
+          <div class="media"><img src="images/new-zealand/hangi.webp" alt="Meat and vegetables lifted from a hāngī earth oven in foil-lined trays" loading="lazy" decoding="async"></div>
+          <a class="story-card__tag" href="destinations/new-zealand.html"><span class="chip__dot" aria-hidden="true"></span>New Zealand, Aotearoa</a>
+          <h3>Hāngī <small>Dinner from the earth</small></h3>
+          <p>For a hāngī, stones are heated until they glow and laid in a pit. Baskets of meat, kūmara (sweet potato) and stuffing go in on top, and the pit is covered with damp cloth and earth so everything steams slowly for hours. It's a feast for celebrations and gatherings.</p>
+          <p class="story-card__where"><strong>Where:</strong> Cultural evenings in Rotorua</p>
+        </article>
+        <article class="story-card" data-dest="new-zealand" data-keys="new-zealand" data-reveal>
+          <div class="media"><img src="images/new-zealand/paua.webp" alt="A raw pāua in its iridescent blue-green shell" loading="lazy" decoding="async"></div>
+          <a class="story-card__tag" href="destinations/new-zealand.html"><span class="chip__dot" aria-hidden="true"></span>New Zealand, Aotearoa</a>
+          <h3>Pāua <small>Treasure in an iridescent shell</small></h3>
+          <p>New Zealand's endemic abalone is a sea snail whose shell flashes blue and green. The meat is minced into fritters or sliced and seared. Gathering is tightly regulated: pāua can only be taken by free diving, never with scuba, and daily limits apply.</p>
+          <p class="story-card__where"><strong>Where:</strong> Fish shops and seaside cafés, especially in Kaikōura</p>
+        </article>
+        <article class="story-card" data-dest="new-zealand" data-keys="new-zealand" data-reveal>
+          <div class="media"><img src="images/new-zealand/kina.webp" alt="Fresh orange kina roe ready to be eaten" loading="lazy" decoding="async"></div>
+          <a class="story-card__tag" href="destinations/new-zealand.html"><span class="chip__dot" aria-hidden="true"></span>New Zealand, Aotearoa</a>
+          <h3>Kina <small>The taste of the sea</small></h3>
+          <p>Kina is a native sea urchin, prized for its roe and often eaten raw straight from the shell. Its flavour is briny and rich, and many people find it an acquired taste.</p>
+          <p class="story-card__where"><strong>Where:</strong> Coastal markets and Māori food festivals</p>
+        </article>
+        <article class="story-card" data-dest="new-zealand" data-keys="new-zealand" data-reveal>
+          <div class="media"><img src="images/new-zealand/cheese-rolls.webp" alt="A tray of golden, toasted Southland cheese rolls" loading="lazy" decoding="async"></div>
+          <a class="story-card__tag" href="destinations/new-zealand.html"><span class="chip__dot" aria-hidden="true"></span>New Zealand, Aotearoa</a>
+          <h3>Southland cheese rolls <small>&quot;Southland sushi&quot;</small></h3>
+          <p>Slices of white bread are spread with a filling of cheese and evaporated milk, often seasoned with onion soup mix, then rolled up, buttered and toasted golden. They're a southern institution and a fixture of school fundraisers.</p>
+          <p class="story-card__where"><strong>Where:</strong> Cafés and bakeries in Southland and Otago</p>
+        </article>
+        <article class="story-card" data-dest="new-zealand" data-keys="new-zealand" data-reveal>
+          <div class="media"><img src="images/new-zealand/whitebait-fritters.webp" alt="A whitebait fritter served with a wedge of lemon" loading="lazy" decoding="async"></div>
+          <a class="story-card__tag" href="destinations/new-zealand.html"><span class="chip__dot" aria-hidden="true"></span>New Zealand, Aotearoa</a>
+          <h3>Whitebait fritters <small>A springtime obsession</small></h3>
+          <p>Tiny translucent juvenile fish, mostly īnanga, are bound with egg into a fritter and served with lemon and buttered bread. The catch is limited to a short spring season with strict rules, because several of the species are in decline.</p>
+          <p class="story-card__where"><strong>Where:</strong> The West Coast in spring</p>
+        </article>
+        <article class="story-card" data-dest="kyoto" data-keys="kyoto" data-reveal>
+          <div class="media"><img src="images/kyoto/kaiseki.jpg" alt="Small seasonal dishes arranged on lacquerware for a kaiseki meal" loading="lazy" decoding="async"></div>
+          <a class="story-card__tag" href="destinations/kyoto.html"><span class="chip__dot" aria-hidden="true"></span>Kyoto, Japan</a>
+          <h3>Kaiseki <small>The season on a plate</small></h3>
+          <p>Kyoto's refined multi-course meal grew out of the food served at tea ceremonies. A dozen small courses, each built around what's in season, are presented on ceramics and lacquerware chosen to match.</p>
+          <p class="story-card__where"><strong>Where:</strong> Ryokan dinners, or a lunch set at a kaiseki restaurant (far better value)</p>
+        </article>
+        <article class="story-card" data-dest="kyoto" data-keys="kyoto" data-reveal>
+          <div class="media"><img src="images/kyoto/yudofu.jpg" alt="Cubes of silken tofu simmering in a clay pot" loading="lazy" decoding="async"></div>
+          <a class="story-card__tag" href="destinations/kyoto.html"><span class="chip__dot" aria-hidden="true"></span>Kyoto, Japan</a>
+          <h3>Yudōfu <small>Tofu, simmered</small></h3>
+          <p>Silken tofu, made with Kyoto's soft water, is warmed gently in a kelp broth and dipped in soy and citrus. It's a Zen temple dish, especially welcome on a cold day.</p>
+          <p class="story-card__where"><strong>Where:</strong> Restaurants around Nanzen-ji and Arashiyama</p>
+        </article>
+        <article class="story-card" data-dest="amalfi-coast" data-keys="amalfi-coast" data-reveal>
+          <div class="media"><img src="images/amalfi-coast/scialatielli.jpg" alt="Thick ribbons of scialatielli with mussels and clams" loading="lazy" decoding="async"></div>
+          <a class="story-card__tag" href="destinations/amalfi-coast.html"><span class="chip__dot" aria-hidden="true"></span>Amalfi Coast, Italy</a>
+          <h3>Scialatielli ai frutti di mare <small>This coast's own pasta</small></h3>
+          <p>Short, thick ribbons of fresh pasta, a relatively recent invention of this coast, tossed with clams, mussels, prawns and cherry tomatoes. Eat it within sight of the boats that caught the seafood.</p>
+          <p class="story-card__where"><strong>Where:</strong> Trattorias in Amalfi, Atrani and Cetara</p>
+        </article>
+        <article class="story-card" data-dest="amalfi-coast" data-keys="amalfi-coast" data-reveal>
+          <div class="media"><img src="images/amalfi-coast/delizia.jpg" alt="A small dome of lemon sponge glazed with lemon cream" loading="lazy" decoding="async"></div>
+          <a class="story-card__tag" href="destinations/amalfi-coast.html"><span class="chip__dot" aria-hidden="true"></span>Amalfi Coast, Italy</a>
+          <h3>Delizia al limone <small>Lemon, five ways</small></h3>
+          <p>A small dome of sponge soaked in limoncello syrup, filled with lemon custard and glazed with lemon cream. It's a modern classic of the Sorrento peninsula, made with the coast's own sfusato lemons.</p>
+          <p class="story-card__where"><strong>Where:</strong> Pasticcerie along the coast, with a glass of cold limoncello</p>
+        </article>
+        <article class="story-card" data-dest="sacred-valley" data-keys="sacred-valley" data-reveal>
+          <div class="media"><img src="images/sacred-valley/pachamanca.jpg" alt="Potatoes, corn and meat uncovered from a pachamanca pit" loading="lazy" decoding="async"></div>
+          <a class="story-card__tag" href="destinations/sacred-valley.html"><span class="chip__dot" aria-hidden="true"></span>Cusco &amp; the Sacred Valley, Peru</a>
+          <h3>Pachamanca <small>The Andean earth oven</small></h3>
+          <p>The name comes from the Quechua for &quot;earth pot&quot;. Meats marinated in herbs are cooked with potatoes, beans and corn on hot stones buried underground, a cousin of the hāngī on the other side of the Pacific.</p>
+          <p class="story-card__where"><strong>Where:</strong> Country restaurants in the Sacred Valley, especially at weekends</p>
+        </article>
+        <article class="story-card" data-dest="sacred-valley" data-keys="sacred-valley" data-reveal>
+          <div class="media"><img src="images/sacred-valley/choclo.jpg" alt="An ear of giant white Andean corn served with a slice of fresh cheese" loading="lazy" decoding="async"></div>
+          <a class="story-card__tag" href="destinations/sacred-valley.html"><span class="chip__dot" aria-hidden="true"></span>Cusco &amp; the Sacred Valley, Peru</a>
+          <h3>Choclo con queso <small>Giant corn, fresh cheese</small></h3>
+          <p>The Sacred Valley grows a giant white corn with kernels the size of a thumbnail. It's sold boiled on the cob from roadside stalls with a slab of fresh, salty cheese: simple and perfect.</p>
+          <p class="story-card__where"><strong>Where:</strong> Roadside stalls between Pisac and Urubamba</p>
+        </article>
+        <article class="story-card" data-dest="marrakech" data-keys="marrakech" data-reveal>
+          <div class="media"><img src="images/marrakech/tanjia.jpg" alt="Slow-cooked beef in an urn-shaped clay tanjia pot" loading="lazy" decoding="async"></div>
+          <a class="story-card__tag" href="destinations/marrakech.html"><span class="chip__dot" aria-hidden="true"></span>Marrakech, Morocco</a>
+          <h3>Tanjia marrakchia <small>The bachelor's stew</small></h3>
+          <p>Beef or lamb is packed into a tall clay urn with preserved lemon, garlic, cumin and saffron, then left for hours in the hot ashes of a hammam furnace. The result is meltingly tender, and the dish is unique to Marrakech.</p>
+          <p class="story-card__where"><strong>Where:</strong> Grill stalls around the medina's old markets</p>
+        </article>
+        <article class="story-card" data-dest="marrakech" data-keys="marrakech" data-reveal>
+          <div class="media"><img src="images/marrakech/atay.jpg" alt="Mint tea poured from a silver teapot into a small glass" loading="lazy" decoding="async"></div>
+          <a class="story-card__tag" href="destinations/marrakech.html"><span class="chip__dot" aria-hidden="true"></span>Marrakech, Morocco</a>
+          <h3>Atay <small>Mint tea, poured high</small></h3>
+          <p>Green tea brewed with fistfuls of fresh mint and plenty of sugar, then poured from a height to raise a foam. Offering tea is the essence of Moroccan hospitality, and it's polite to accept.</p>
+          <p class="story-card__where"><strong>Where:</strong> Everywhere: riads, cafés and the middle of a negotiation in the souk</p>
+        </article>
+        <article class="story-card" data-dest="oaxaca" data-keys="oaxaca" data-reveal>
+          <div class="media"><img src="images/oaxaca/mole-negro.jpg" alt="Chicken in a glossy, near-black mole sauce" loading="lazy" decoding="async"></div>
+          <a class="story-card__tag" href="destinations/oaxaca.html"><span class="chip__dot" aria-hidden="true"></span>Oaxaca, Mexico</a>
+          <h3>Mole negro <small>The darkest of the seven</small></h3>
+          <p>Oaxaca is called the land of seven moles, and the black one is the most elaborate. Charred chillies, nuts, seeds, spices and chocolate are ground and simmered for hours into a glossy, smoky sauce.</p>
+          <p class="story-card__where"><strong>Where:</strong> Family restaurants and fiestas, and pastes to take home from the markets</p>
+        </article>
+        <article class="story-card" data-dest="oaxaca" data-keys="oaxaca" data-reveal>
+          <div class="media"><img src="images/oaxaca/tlayuda.jpg" alt="A large crisp tlayuda topped with beans, cheese and grilled meat" loading="lazy" decoding="async"></div>
+          <a class="story-card__tag" href="destinations/oaxaca.html"><span class="chip__dot" aria-hidden="true"></span>Oaxaca, Mexico</a>
+          <h3>Tlayuda <small>Oaxaca's giant tortilla</small></h3>
+          <p>A large, thin corn tortilla spread with asiento (unrefined pork lard) and black beans, scattered with quesillo (Oaxacan string cheese) and grilled meat, then folded and crisped over charcoal.</p>
+          <p class="story-card__where"><strong>Where:</strong> Night stalls around the city, as a late-evening snack</p>
+        </article>
+        <article class="story-card" data-dest="oaxaca" data-keys="oaxaca" data-reveal>
+          <div class="media"><img src="images/oaxaca/mezcal-tasting.jpg" alt="Small clay cups of mezcal beside slices of orange" loading="lazy" decoding="async"></div>
+          <a class="story-card__tag" href="destinations/oaxaca.html"><span class="chip__dot" aria-hidden="true"></span>Oaxaca, Mexico</a>
+          <h3>Mezcal <small>Agave, fire and time</small></h3>
+          <p>Agave hearts are roasted in earthen pits, crushed, fermented and distilled. Each palenque, agave variety and still produces something different, smoky, floral or mineral, and some wild agaves take decades to mature.</p>
+          <p class="story-card__where"><strong>Where:</strong> Palenques in Santiago Matatlán, and tasting bars in the city</p>
+        </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="grid footer__top">
+        <div class="footer__brand">
+          <a class="wordmark" href="index.html" aria-label="Far Afield, home"><span class="wordmark__mark" aria-hidden="true"></span>Far <em>Afield</em></a>
+          <p>A journal of slow travel: long stays, good food, and the practical notes we wish we'd had before we went.</p>
+        </div>
+        <div class="footer__col">
+          <h2>Destinations</h2>
+          <ul role="list">
+            <li><a href="destinations/new-zealand.html">New Zealand</a></li>
+            <li><a href="destinations/kyoto.html">Kyoto</a></li>
+            <li><a href="destinations/amalfi-coast.html">Amalfi Coast</a></li>
+            <li><a href="destinations/sacred-valley.html">Cusco &amp; the Sacred Valley</a></li>
+            <li><a href="destinations/marrakech.html">Marrakech</a></li>
+            <li><a href="destinations/oaxaca.html">Oaxaca</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h2>Journal</h2>
+          <ul role="list">
+            <li><a href="destination.html">All destinations</a></li>
+            <li><a href="destination.html#when">When to go</a></li>
+            <li><a href="culture.html">Culture</a></li>
+            <li><a href="food.html">Food</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h2>Far Afield</h2>
+          <ul role="list">
+            <li><a href="about.html">About</a></li>
+            <li><a href="about.html#how-we-travel">How we travel</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> Far Afield. Travel details change, so check before you go.</p>
+        <a class="back-to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
